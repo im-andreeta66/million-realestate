@@ -1,0 +1,30 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Million.RealEstate.Api", "Million.RealEstate.Api.csproj", "{30C20640-7DDF-BAE6-A718-F242C6C06DF3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Million.RealEstate.Api.Tests", "Million.RealEstate.Api.Tests\Million.RealEstate.Api.Tests.csproj", "{A330C158-2C9B-4F1A-82FE-185E11B2E531}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{30C20640-7DDF-BAE6-A718-F242C6C06DF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30C20640-7DDF-BAE6-A718-F242C6C06DF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30C20640-7DDF-BAE6-A718-F242C6C06DF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30C20640-7DDF-BAE6-A718-F242C6C06DF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A330C158-2C9B-4F1A-82FE-185E11B2E531}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A330C158-2C9B-4F1A-82FE-185E11B2E531}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A330C158-2C9B-4F1A-82FE-185E11B2E531}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A330C158-2C9B-4F1A-82FE-185E11B2E531}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {223AB45E-F688-478F-A0C4-18E3B7F4A960}
+	EndGlobalSection
+EndGlobal
