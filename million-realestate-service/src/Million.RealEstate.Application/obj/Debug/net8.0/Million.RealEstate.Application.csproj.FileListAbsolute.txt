@@ -1,0 +1,16 @@
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Application/bin/Debug/net8.0/Million.RealEstate.Application.deps.json
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Application/bin/Debug/net8.0/Million.RealEstate.Application.dll
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Application/bin/Debug/net8.0/Million.RealEstate.Application.pdb
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Application/bin/Debug/net8.0/Million.RealEstate.Domain.dll
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Application/bin/Debug/net8.0/Million.RealEstate.Domain.pdb
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Application/obj/Debug/net8.0/Million.RealEstate.Application.csproj.AssemblyReference.cache
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Application/obj/Debug/net8.0/Million.RealEstate.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Application/obj/Debug/net8.0/Million.RealEstate.Application.AssemblyInfoInputs.cache
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Application/obj/Debug/net8.0/Million.RealEstate.Application.AssemblyInfo.cs
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Application/obj/Debug/net8.0/Million.RealEstate.Application.csproj.CoreCompileInputs.cache
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Application/obj/Debug/net8.0/Million.RealEstate.Application.sourcelink.json
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Application/obj/Debug/net8.0/Million..A83475BC.Up2Date
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Application/obj/Debug/net8.0/Million.RealEstate.Application.dll
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Application/obj/Debug/net8.0/refint/Million.RealEstate.Application.dll
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Application/obj/Debug/net8.0/Million.RealEstate.Application.pdb
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Application/obj/Debug/net8.0/ref/Million.RealEstate.Application.dll

@@ -1,0 +1,13 @@
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Domain/obj/Debug/net8.0/Million.RealEstate.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Domain/obj/Debug/net8.0/Million.RealEstate.Domain.AssemblyInfoInputs.cache
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Domain/obj/Debug/net8.0/Million.RealEstate.Domain.AssemblyInfo.cs
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Domain/obj/Debug/net8.0/Million.RealEstate.Domain.csproj.CoreCompileInputs.cache
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Domain/obj/Debug/net8.0/Million.RealEstate.Domain.sourcelink.json
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Domain/bin/Debug/net8.0/Million.RealEstate.Domain.deps.json
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Domain/bin/Debug/net8.0/Million.RealEstate.Domain.dll
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Domain/bin/Debug/net8.0/Million.RealEstate.Domain.pdb
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Domain/obj/Debug/net8.0/Million.RealEstate.Domain.dll
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Domain/obj/Debug/net8.0/refint/Million.RealEstate.Domain.dll
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Domain/obj/Debug/net8.0/Million.RealEstate.Domain.pdb
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Domain/obj/Debug/net8.0/ref/Million.RealEstate.Domain.dll
+/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Domain/obj/Debug/net8.0/Million.RealEstate.Domain.csproj.AssemblyReference.cache

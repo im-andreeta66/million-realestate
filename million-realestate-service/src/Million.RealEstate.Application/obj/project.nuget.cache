@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "9mGpDnZhNhA=",
+  "success": true,
+  "projectFilePath": "/Users/andreeobando/million-realestate/million-realestate-service/src/Million.RealEstate.Application/Million.RealEstate.Application.csproj",
+  "expectedPackageFiles": [
+    "/Users/andreeobando/.nuget/packages/mongodb.bson/3.5.1/mongodb.bson.3.5.1.nupkg.sha512",
+    "/Users/andreeobando/.nuget/packages/system.memory/4.5.5/system.memory.4.5.5.nupkg.sha512",
+    "/Users/andreeobando/.nuget/packages/system.runtime.compilerservices.unsafe/5.0.0/system.runtime.compilerservices.unsafe.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
