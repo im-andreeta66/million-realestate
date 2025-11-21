@@ -1,7 +1,7 @@
 
 # Million Real Estate
 
-Million Real Estate is a small full-stack project to list and search properties.  
+Million Real Estate is a project to list and search properties.  
 
 - **Backend:** .NET 8 Web API + MongoDB  
 - **Frontend:** Next.js 16 (App Router) + React + Tailwind CSS  
